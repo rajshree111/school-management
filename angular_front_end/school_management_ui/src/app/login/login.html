@@ -1,0 +1,15 @@
+<h2>Admin Login</h2>
+
+<form (ngSubmit)="login()" #loginForm="ngForm">
+  <input type="email" name="email" [(ngModel)]="email" placeholder="Email" required />
+  <input type="password" name="password" [(ngModel)]="password" placeholder="Password" required />
+  <button type="submit">Login</button>
+</form>
+
+<p>OR</p>
+<button (click)="oauthLogin('google')">Login with Google</button>
+<button (click)="oauthLogin('facebook')">Login with Facebook</button>
+
+<a [routerLink]="['/signup']">Sign Up</a>
+
+
